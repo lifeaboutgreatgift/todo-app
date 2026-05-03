@@ -1,21 +1,6 @@
 
 let currentFilter = "all";
 
-const themeToggle = document.getElementById("themeToggle");
-
-themeToggle.addEventListener("click", () => {
-  const isDark = document.body.classList.toggle("dark-mode");
-  localStorage.setItem("theme", isDark ? "dark" : "light");
-  themeToggle.innerHTML = isDark ? "☀️ Light Mode" : "🌙 Dark Mode";
-});
-
-// Apply saved theme and button text on load
-if (localStorage.getItem("theme") === "dark") {
-  document.body.classList.add("dark-mode");
-  themeToggle.innerHTML = "☀️ Light Mode";
-} else {
-  themeToggle.innerHTML = "🌙 Dark Mode";
-}
 
 function addTask() {
   const input = document.getElementById("taskInput");
